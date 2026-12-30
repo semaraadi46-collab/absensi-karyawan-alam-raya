@@ -1,0 +1,17 @@
+﻿{
+  "hosting": {
+    "target": "karyawan",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/",
+        "destination": "/absensi-karyawan.html"
+      }
+    ]
+  }
+}

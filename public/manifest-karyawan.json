@@ -1,0 +1,20 @@
+{
+  "name": "Absensi Karyawan - CV Alam Raya",
+  "short_name": "Alam Raya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "./logo_alamraya.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./logo_alamraya.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

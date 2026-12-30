@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "absensi-alam-raya-app"
+  },
+  "targets": {
+    "absensi-alam-raya-app": {
+      "hosting": {
+        "karyawan": [
+          "absensi-karyawan-alam-raya"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
